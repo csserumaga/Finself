@@ -23,6 +23,14 @@
     {
       "source": "/logout",
       "destination": "/api/index?route=logout"
+    },
+    {
+      "source": "/confirm",
+      "destination": "/api/index?route=confirm"
+    },
+    {
+      "source": "/resend",
+      "destination": "/api/index?route=resend"
     }
   ]
 }

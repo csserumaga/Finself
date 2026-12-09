@@ -3,3 +3,6 @@
 Personal finance portal. Production: https://finself-portal.vercel.app
 
 Connect a dedicated Supabase project to Vercel finself-portal. Set NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY (or NEXT_PUBLIC_SUPABASE_ANON_KEY) in Production environment variables. Never commit credentials or use a service-role key. Enable email/password authentication, email confirmation, set Auth Site URL to https://finself-portal.vercel.app/login, configure email delivery, then redeploy. Registration remains disabled until configured. Financial tracking is not yet implemented. Do not collect financial data before implementing and testing user-level authorization and privacy controls.
+
+## Hosted email confirmation
+In Supabase Authentication > URL Configuration set Site URL to https://finself-portal.vercel.app (no trailing slash); add https://finself-portal.vercel.app/login to Redirect URLs. In Authentication > Email Templates > Confirm signup set subject to "Welcome to FinSelf — verify your email" and paste email/confirm-signup.html into the template body. The link opens /confirm, then a user-initiated POST verifies the token without exposing an access token in a redirect. The /resend page requests fresh confirmation links. Custom SMTP must be configured separately for a public launch.
