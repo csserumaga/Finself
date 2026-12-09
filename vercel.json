@@ -31,6 +31,15 @@
     {
       "source": "/resend",
       "destination": "/api/index?route=resend"
+    },
+    {
+      "source": "/transactions",
+      "destination": "/api/index?route=transactions"
     }
-  ]
+  ],
+  "functions": {
+    "api/index.js": {
+      "maxDuration": 30
+    }
+  }
 }

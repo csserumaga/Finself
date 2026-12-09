@@ -1,0 +1,5 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const f=require('../lib/finance');
+test('net cash flow includes negative balances',()=>{assert.equal(f.net('1000','1200'),-200n);assert.equal(f.net(2000,1000),1000n)});
+test('empty ledger has useful guidance',()=>assert.match(f.insight({entry_count:0}),/Start/));
+test('valid record and rejects bad values',()=>{const input={kind:'expense',amount:'5000',category:'Food',description:'Lunch',occurred_on:f.today()};assert.equal(f.validate(input).amount,5000);for(const amount of ['0','-1','1.2','1000000000001','1e4'])assert.throws(()=>f.validate({...input,amount}));assert.throws(()=>f.validate({...input,occurred_on:'2025-02-30'}));assert.throws(()=>f.validate({...input,kind:'other'}));});
+test('valid UUID and formatting',()=>{assert.equal(f.validId('not-id'),false);assert.equal(f.validId('c3a4c240-16ce-4ee1-bbdc-7aad7d69e6fb'),true);assert.equal(f.formatAmount(1000),'1,000')});

@@ -6,3 +6,6 @@ Connect a dedicated Supabase project to Vercel finself-portal. Set NEXT_PUBLIC_S
 
 ## Hosted email confirmation
 In Supabase Authentication > URL Configuration set Site URL to https://finself-portal.vercel.app (no trailing slash); add https://finself-portal.vercel.app/login to Redirect URLs. In Authentication > Email Templates > Confirm signup set subject to "Welcome to FinSelf — verify your email" and paste email/confirm-signup.html into the template body. The link opens /confirm, then a user-initiated POST verifies the token without exposing an access token in a redirect. The /resend page requests fresh confirmation links. Custom SMTP must be configured separately for a public launch.
+
+## Phase 1: command center and transaction ledger
+The public landing page, protected dashboard and income/expense ledger use the Supabase finself_transactions table and finself_summary RPC. Uganda shillings, whole units, dates in Africa/Kampala, latest 100 entries shown; all-time net means recorded movement only. No bank data is imported. Run npm test for finance validation tests. Phase 2 will add budgeting, accounts, goals and debts. Database migration was applied in the dedicated FinSelf database; see database/phase1.sql.
