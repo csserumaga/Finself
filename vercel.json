@@ -35,6 +35,10 @@
     {
       "source": "/transactions",
       "destination": "/api/index?route=transactions"
+    },
+    {
+      "source": "/accounts",
+      "destination": "/api/index?route=accounts"
     }
   ],
   "functions": {

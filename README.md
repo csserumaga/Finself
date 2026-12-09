@@ -9,3 +9,6 @@ In Supabase Authentication > URL Configuration set Site URL to https://finself-p
 
 ## Phase 1: command center and transaction ledger
 The public landing page, protected dashboard and income/expense ledger use the Supabase finself_transactions table and finself_summary RPC. Uganda shillings, whole units, dates in Africa/Kampala, latest 100 entries shown; all-time net means recorded movement only. No bank data is imported. Run npm test for finance validation tests. Phase 2 will add budgeting, accounts, goals and debts. Database migration was applied in the dedicated FinSelf database; see database/phase1.sql.
+
+## Phase 2
+Accounts, assets and liabilities are manually entered in UGX. Opening balance means start of opening date; linked transactions on/after that date adjust liquid balances. Unallocated and older transactions count in cash flow but not net worth. Non-liquid assets and liabilities are manual snapshots. Negative liquid balances count as liabilities. Existing transactions remain unallocated until explicitly edited. Transfers are not yet supported. See database/phase2.sql.
