@@ -1,0 +1,28 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/index?route=home"
+    },
+    {
+      "source": "/login",
+      "destination": "/api/index?route=login"
+    },
+    {
+      "source": "/register",
+      "destination": "/api/index?route=register"
+    },
+    {
+      "source": "/dashboard",
+      "destination": "/api/index?route=dashboard"
+    },
+    {
+      "source": "/profile",
+      "destination": "/api/index?route=profile"
+    },
+    {
+      "source": "/logout",
+      "destination": "/api/index?route=logout"
+    }
+  ]
+}
