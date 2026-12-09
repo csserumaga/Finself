@@ -12,3 +12,6 @@ The public landing page, protected dashboard and income/expense ledger use the S
 
 ## Phase 2
 Accounts, assets and liabilities are manually entered in UGX. Opening balance means start of opening date; linked transactions on/after that date adjust liquid balances. Unallocated and older transactions count in cash flow but not net worth. Non-liquid assets and liabilities are manual snapshots. Negative liquid balances count as liabilities. Existing transactions remain unallocated until explicitly edited. Transfers are not yet supported. See database/phase2.sql.
+
+## Phase 3 — budgeting
+Current-month spending plans and category limits persist in Supabase. Daily allowance uses recorded cash/bank/mobile money (excludes savings), unpaid commitments, emergency buffer, days until next income and month-end. No predicted income is counted. Plans must be entered each month and reserves updated as bills are paid. Category limits are independent monitoring thresholds. All recommendations are deterministic estimates. See database/phase3.sql.

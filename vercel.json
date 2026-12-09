@@ -39,6 +39,10 @@
     {
       "source": "/accounts",
       "destination": "/api/index?route=accounts"
+    },
+    {
+      "source": "/budget",
+      "destination": "/api/index?route=budget"
     }
   ],
   "functions": {
