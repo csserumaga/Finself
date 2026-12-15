@@ -15,3 +15,6 @@ Accounts, assets and liabilities are manually entered in UGX. Opening balance me
 
 ## Phase 3 — budgeting
 Current-month spending plans and category limits persist in Supabase. Daily allowance uses recorded cash/bank/mobile money (excludes savings), unpaid commitments, emergency buffer, days until next income and month-end. No predicted income is counted. Plans must be entered each month and reserves updated as bills are paid. Category limits are independent monitoring thresholds. All recommendations are deterministic estimates. See database/phase3.sql.
+
+## Project Life — Decision Lab MVP
+Authenticated users can simulate a goal at /decision. Inputs are manually entered, never persisted by the application, and use whole UGX. Four scenarios compare steady monthly cash surplus. The model excludes investment returns, inflation, fees and variable income. No new database migration or AI credentials are needed. Run npm test. Before production release, verify authenticated GET/POST, CSRF, mobile layout, and existing routes in an isolated preview. Future work: consent-based ledger prefill, saved goals with RLS, daily briefings, beta feedback and pricing validation.

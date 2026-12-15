@@ -43,6 +43,10 @@
     {
       "source": "/budget",
       "destination": "/api/index?route=budget"
+    },
+    {
+      "source": "/decision",
+      "destination": "/api/index?route=decision"
     }
   ],
   "functions": {
