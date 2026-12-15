@@ -18,3 +18,6 @@ Current-month spending plans and category limits persist in Supabase. Daily allo
 
 ## Project Life — Decision Lab MVP
 Authenticated users can simulate a goal at /decision. Inputs are manually entered, never persisted by the application, and use whole UGX. Four scenarios compare steady monthly cash surplus. The model excludes investment returns, inflation, fees and variable income. No new database migration or AI credentials are needed. Run npm test. Before production release, verify authenticated GET/POST, CSRF, mobile layout, and existing routes in an isolated preview. Future work: consent-based ledger prefill, saved goals with RLS, daily briefings, beta feedback and pricing validation.
+
+## LIFE Now and Debt planner
+The dashboard includes deterministic personalised priority actions, onboarding guidance and cash-reserve context. /debt compares fixed-rate reducing-balance repayment scenarios. No new database schema or AI service. Calculator inputs are ephemeral. Preview authentication requires Supabase configuration for the preview environment.

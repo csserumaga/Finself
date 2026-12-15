@@ -47,6 +47,10 @@
     {
       "source": "/decision",
       "destination": "/api/index?route=decision"
+    },
+    {
+      "source": "/debt",
+      "destination": "/api/index?route=debt"
     }
   ],
   "functions": {
